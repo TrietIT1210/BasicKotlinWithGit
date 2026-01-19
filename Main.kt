@@ -1,3 +1,3 @@
 fun main() {
-    println("Code dau tien voi Kotlin")
+    println("Hello World. Toi da biet dung Git")
 }
